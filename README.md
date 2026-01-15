@@ -3,13 +3,10 @@
 ## Student Information
 **Name:** Okeke Kizito Chibueze 
 **Matric Number:** 24/15103  
-**GitHub Repository:** [https://github.com/yourusername/student-grade-manager]
+**GitHub Repository:** [https://github.com/Kizito24-hub/Student_Grade_Manager/]
 
 ## Project Overview
 The Student Grade Management System is a Python-based console application designed to help educators manage student information, record grades, calculate averages, and generate student reports. The system provides persistent storage using JSON files and includes features for adding, viewing, updating, and deleting student records.
-
----
-
 ## Complete Software Development Life Cycle (SDLC)
 
 ### Phase 1: Planning and Requirements Analysis
